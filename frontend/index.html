@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Turn a raw git diff into a reviewer-friendly pull request description.">
+  <title>PR Diff Writer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <nav><span class="logo">PR<span>•</span>DW</span><span class="nav-note">built for the “what changed?” box</span></nav>
+    <section class="hero">
+      <div class="kicker">SHIP WITH CLARITY</div>
+      <h1>Stop writing<br><em>“fixed stuff.”</em></h1>
+      <p class="lede">Paste your git diff. Get a pull request description that explains what changed, why it matters, and what a reviewer should check.</p>
+      <div class="proof"><span class="dot"></span>One focused workflow · no accounts · no busywork</div>
+    </section>
+    <section class="workspace">
+      <div class="input-panel">
+        <div class="panel-head"><span>01 / PASTE YOUR DIFF</span><button id="sampleBtn" class="ghost">Load sample</button></div>
+        <label class="sr-only" for="diffInput">Git diff</label>
+        <textarea id="diffInput" spellcheck="false" placeholder="diff --git a/src/... b/src/...\n@@ ...\n+ your changes here"></textarea>
+        <div class="input-foot"><span id="charCount">0 / 50,000</span><button id="generateBtn" class="primary">Write my PR <span>↗</span></button></div>
+      </div>
+      <div class="output-panel">
+        <div class="panel-head"><span>02 / REVIEW-READY DESCRIPTION</span><button id="copyBtn" class="ghost" disabled>Copy markdown</button></div>
+        <div id="output" class="output empty"><span class="output-mark">✦</span><p>Your description will land here.</p><small>We’ll keep the language concrete and the scope honest.</small></div>
+      </div>
+    </section>
+    <footer><span>AI runs on the backend only.</span><span>Built for developers who ship.</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

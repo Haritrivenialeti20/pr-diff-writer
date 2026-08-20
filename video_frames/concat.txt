@@ -1,0 +1,13 @@
+file '/home/ubuntu/pr-diff-writer/video_frames/slide_01.png'
+duration 19.553
+file '/home/ubuntu/pr-diff-writer/video_frames/slide_02.png'
+duration 19.553
+file '/home/ubuntu/pr-diff-writer/video_frames/slide_03.png'
+duration 19.553
+file '/home/ubuntu/pr-diff-writer/video_frames/slide_04.png'
+duration 19.553
+file '/home/ubuntu/pr-diff-writer/video_frames/slide_05.png'
+duration 19.553
+file '/home/ubuntu/pr-diff-writer/video_frames/slide_06.png'
+duration 19.553
+file '/home/ubuntu/pr-diff-writer/video_frames/slide_06.png'
